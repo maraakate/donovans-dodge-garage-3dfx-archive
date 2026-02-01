@@ -1,0 +1,1033 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>TDG-3dfx-V5-6000 FAQ</title>
+</head>
+
+<body bgcolor="#000000" text="#FFFFFF" link="#00FF00" vlink="#00FFFF">
+
+<p><font face="Comic Sans MS" size="3">The V5-6000 FAQ</font></p>
+<p><a href="v6k_faq_de.htm"><img border="1" src="logos/german_flag.gif" alt="Deutsche Version" width="40" height="24"></a>&nbsp;
+<a href="v6k_faq_nl.html"><img border="1" src="logos/dutch_flag.gif" alt="Dutch version" width="36" height="24"></a></p>
+<p><font size="2" face="Comic Sans MS">This FAQ page will cover some history and
+technical data regarding the 3dfx V5-6000.</font></p>
+<p><font face="Comic Sans MS" size="2">The old V5-6000 group message board is
+here: <a href="http://p068.ezboard.com/bvoodoo56000resourcegroup" target="_blank">http://p068.ezboard.com/bvoodoo56000resourcegroup</a></font></p>
+<p><font face="Comic Sans MS" size="2">Sign up and start posting!</font></p>
+<p><font face="Comic Sans MS" size="2">I'd love to hear feedback, suggestions,
+corrections and additional information! Please feel to <a href="mailto:garydonovan@hotmail.com">e-mail.</a></font></p>
+<hr size="6">
+
+<p><font size="2" face="Comic Sans MS">History- The VSA-100 family was
+introduced at Comdex '99 computer hardware show on November 17, 1999. Shown at
+the show were three boards, a 4500, a 5500 and the 6000 shown below. None of the
+boards were functional items, they were just static displays to show the press.</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_2.jpg" width="579" height="375"></font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS">&nbsp;The Comdex'99
+V5-6000 was a mock up board that did not and could not function.</font></p>
+
+<p><font size="2" face="Comic Sans MS">Trivia #1- A Japanese tech site covering
+Comdex'99 mistakenly called the Comdex V5-6000 a 6500. 3dfx documents prior and
+after Comdex'99 clearly identify the board as a V5-6000.</font></p>
+
+<p><font size="2" face="Comic Sans MS">Trivia #2- The 6000 was planned from the
+inception of the VSA-100 chip family. 3dfx was working on testing power supplies
+for the V6K as far back as the 36th week of 1999, 10 weeks before the VSA-100 chip
+was even announced at Comdex'99 and the mock up cards shown.</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_3.jpg" width="597" height="271"></font></p>
+
+<p><font size="2" face="Comic Sans MS">Trivia #3- Only two Comdex V6K were known
+to exist, for &quot;the dog and pony show&quot; as one engineer put it. They
+were strictly for photo-ops till the real thing could be produced. Shown above
+is a rare picture from 3dfx showing a Comdex'99 V6K with what looks like uncut
+V3-3000 heatsinks.&nbsp;</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_1.jpg" width="595" height="378"></font></p>
+
+<p><font size="2" face="Comic Sans MS">Trivia #4- The Comdex '99 was a dummy PCB
+populated with components with no traces or connections, even the AGP connector
+contacts just stop.</font></p>
+
+<p><font size="2" face="Comic Sans MS">Trivia #5- The Comdex '99 boards has 4
+Voodoo 3-3500 chips! Hence the VSA-100 decals covering the chips during the
+show.</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS">Voodoo Volts- Odd as it seems now in the
+current age of computers, the original V5-6000 included an external power
+supply. The reason for this was back in 1999-2000 the average PC power supply
+was a wimpy 200 watts compared to today's 400-600 watt high performance
+monsters! The V6K at full load pulls a reported 50 or 60 watts of power and in 1999 to ensure adequate
+operation an external brick was the solution chosen. Shown below are the two
+versions, one is for the early boards with four pin connector, the other for the
+later cards with the single pin with ground on the outside of the barrel. In
+either case both bricks provide 12V positive and a ground.&nbsp;</font></p>
+<p><font size="2" face="Comic Sans MS">Don't have a brick to run your V6K? See
+the section below regarding internal power hookups.</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_7.jpg" width="499" height="220"></font></p>
+<p align="center"><font size="2" face="Comic Sans MS">Close up of early and late
+power connectors on V6K PCB.</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_11.jpg" width="337" height="201"></font></p>
+<p align="center"><font size="2" face="Comic Sans MS">Close up of power
+connectors from early and late Voodoo Volts.</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_9.jpg" width="519" height="480"></font></p>
+<p align="center"><font size="2" face="Comic Sans MS">Early Voodoo Volts (Celestia,
+rated 12V @ 10amps) shown
+with Intel revision 1 V6K.</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_19.jpg" width="496" height="203"></font></p>
+<p align="center"><font size="2" face="Comic Sans MS">Pin out schematic of early
+Voodoo Volts</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_8.jpg" width="498" height="461"></font></p>
+<p align="center"><font size="2" face="Comic Sans MS">Later &quot;single
+pin&quot; Voodoo Volts, (Ault inc., rated 12 volts @ 4.6 amps)</font></p>
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Note- Not
+all bricks had 3dfx decals on them, just most of the units that were shown to
+the press or used in photo-ops.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Note- One <a target="_blank" href="http://www.x86-secret.com/articles/divers/v5-6000/v56kgb-6.htm">hardware
+site tested</a> a V5-6000, and found it pulled 48 watts through the Molex
+connection under full load. Of course the card also pulls some power through the
+AGP slot for other functions and the AGP 1/2x spec provides for up to 25 watts
+of power... so the reported 50-60 watts of power is right in the ballpark.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Note- In an
+interview September 2000, Scott Sellers of 3dfx indicated the V5-6000 pulled 50
+watts of power. Based on the two figures that I have heard, does the early
+higher clocked 183 mhz cards pull 60 watts and the later cards 166 mhz boards
+pull 50 watts?</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">&nbsp;Quote
+from former STB employee: The second design power supply was taken from the
+Galileo dual flat panel monitors that the Specialized Technology Group (from
+within STB) had developed. We had them in stock so we used them. Most of the
+early ones had 3dfx stickers over the STB logo.</font></p>
+
+<hr size="6">
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Voodoo Volts
+dynamic load testing V3 board</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v5_pb.jpg" width="590" height="219"></font></p>
+
+<p align="left"><font color="#FFFFFF" size="2" face="Comic Sans MS">Proof that
+the V5-6000 wasn't an afterthought in the VSA-100 program is shown here: Your
+looking at a Voodoo Volts dynamic load test board dated 36-99! The date of this
+item pre-dates ANY of the VSA-100 engineering samples by 8 weeks.</font></p>
+
+<p align="left"><font color="#FFFFFF" size="2" face="Comic Sans MS">As explained
+to me by the engineer responsible for the program, 3dfx was very concerned about
+clean power supply available to the V6K. This board would test various external
+power supplies and dynamically load them as if connected to a real V5-6000 which
+didn't even exist yet!&nbsp;</font></p>
+
+<p align="left"><font color="#FFFFFF" size="2" face="Comic Sans MS">The PCB
+shown above has a Voodoo 3 chipset on board with 8MB of SGRAM and is powered up
+through the external &quot;mini Molex&quot; connector above the VGA connector.</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v5_pb_molex.jpg" width="400" height="247"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">If you look close at the
+Comdex '99 mock up, you will see a spot on the PCB above the VGA connector for a
+mini Molex connector just like this one.</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS">A note on revisions-</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_10.jpg" width="500" height="648"></font></p>
+
+<p><font size="2" face="Comic Sans MS">Most people refer to the boards by the
+PCB date as the actual revision which is actually the date the PCB was
+manufactured, not the revision of the board. The date will be in a white block
+most of the time in the following four digit format: week and year.
+&quot;3900&quot; would refer to the 39th week of the year 2000 which is roughly
+October 25th, 2000. The actual board revision is a series of numbers in copper
+followed by a letter/number prefix. As you can see in the examples above you
+will see a board date in a silkscreen white block and PCB number and revision in
+a darker block.</font></p>
+
+<p><font size="2" face="Comic Sans MS" color="#00FF00">Hank Semenec quotes-
+&quot;3700 (date) is a marker added by PCB manufacturer at the time. The final revision number is etched in copper on the back side by the AGP connector. And the number is 210-0391-001-A. This is the card from
+the pre-production run in Mexico.&quot;</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS">Revisions- Shown below are the
+functioning versions of the V6K.&nbsp;</font></p>
+<p><font size="2" face="Comic Sans MS">A good deal of the FAQ information and
+pictures below is courtesy of the now defunct V5-6000 support website run by
+Logical Madness. I don't agree 100% with all the information provided and will
+note areas of disagreement which are based on my own experiences with the
+V5-6000.</font></p>
+
+<hr size="6">
+<p align="left"><font size="2" face="Comic Sans MS"> 0700-A0 &amp; 1500-A1 Series FAQ and data sheet.</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_4.jpg" width="595" height="215"></font></p>
+<p align="left">&nbsp;</p>
+<p align="left"><font size="2" face="Comic Sans MS">* x4 VSA-100 processors default clocked at 143mhz
+(every 1500 I have seen running is at 166mhz or 167mhz)<br>
+* 128mb of 5.4ns SDRAM<br>
+* Intel bridge chip<br>
+* Old style proprietary 3dfx 'Voodoo Volts' (+12v) power supply</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">The Revision 1 series of voodoo 5 6000 cards were the first
+functioning units ever produced. Distinguishable by the presence of a larger 'Intel' bridge chip located in the
+bottom left corner of the card, a lot if not most of these cards were not 100% operational or stable when released, and served mainly as prototype display cards
+for press photos. These cards, being 'Alpha' in PCB design, suffered from many design flaws and compatibility issues, and had undergone a number of revision
+updates. Due to lack of concrete information, details of the cards changes are as of yet undocumented.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">Known issues:</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Broken Analog SLI; SLI bands out of alignment. Known to affect all
+Intel based 6000's</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Motherboard chipset compatibility issues. non-video POST beeps reported on
+various non-'Intel' based motherboards, failure to run on early Intel
+motherboards due to bug.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Power supply / video card burnout issues related to +12v
+proprietary
+3dfx power supply.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* VSA-100 chip burnout or short life expectancy issues when clocked over 143mhz.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Reported Unstable operation at 143mhz or above. NOTE: Some
+Intel based 6000's have been reported good at 166mhz, while most (probably earlier model
+Intel's) will only work at 143mhz and below - depends on individual card</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Rare proprietary 3dfx power supply REQUIRED for operation. (Internal hookup possible
+through hardware modification.</font></p>
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">NOTE- Not
+all boards have &quot;flap&quot; shown in picture above, most of the time it is
+snapped off after the boards are finished.</font></p>
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">NOTE- The
+Intel version V5-6000 uses unique VSA-100 drivers due to the Intel bridge chip
+not having a pixel clock generator on the outside. August 2000 or earlier
+VSA-100 drivers are required.</font></p>
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">TRIVIA- Only
+one batch of Intel boards were made, &quot;promo mainly,&quot; maybe 100+ was
+the estimate..</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Hank Semenec
+quotes- &quot;The
+failure of the Intel revision board to work on early Intel motherboards is caused
+by a bug- The Intel AGP port runs configuration cycle on itself for DEV 0 so
+both devices compete for the CFG cycle and lock. The Hint chips did not have
+this problem, indeed I'm told they were redesigned by Hint to avoid it.&quot;</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">3/2012
+Update- I have a functioning 1500 which works on an Abit VA6 (VIA based)
+motherboard, no boot with an Intel board and no boot with another VIA board.
+Clearly not all non-Intel motherboards are suitable.&nbsp;</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">One
+&quot;1500&quot; owner (Tom) reports success with a MSI KT3 Ultra-ARU under
+Windows 98 and Gino reports the Tyan Tiger MPX S2466 works with his &quot;1500&quot;<br>
+</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS"> &nbsp;2600-A2 Series FAQ and data sheet</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_5.jpg" width="595" height="209"></font></p>
+<p align="left">&nbsp;</p>
+<p align="left"><font size="2" face="Comic Sans MS">* x4 VSA-100 processors default clocked at 183mhz<br>
+* 128mb of 5.5ns SDRAM<br>
+* HiNT SLI bridge chip<br>
+* Old style proprietary 3dfx 'Voodoo Volts' (+12v) power supply<br>
+* Internal power (+12v) (Ground) hookup capable</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">The Revision 2 series of voodoo 5 6000 cards were the first to undergo changes that
+fixed issues discovered from the Revision 1 series of cards. Most notably, the Intel
+bridge chip on the revision 1 cards were replaced with a HiNT bridge chip on these models
+to solve severe motherboard compatibility issues. Other noteworthy changes were the addition of an internal hookup which allowed
+the card to be powered via the systems PSU, rather than using the old proprietary 3dfx
+power supplies which otherwise would be needed to work this revision of card. We've had
+very positive feedback from these revisions of cards. Reports have been from various
+cards in 100% working condition running stable at 183mhz and powered internally. Several
+issues which have been bothering other users of Revision 3 and 4 cards don't seem to be
+present in these models, so if you have a good working revision 2 card, congrats. Also
+take note that these revisions of cards used faster SDRAM than in later models, so the
+cards have a better success rate when clocked at their desired 183mhz speed.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">Known issues:</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Motherboard chipset compatibility issues. non-video POST beeps reported
+on various early 'Intel' and 'SiS' based motherboards. 'VIA' chipset based motherboards recommended.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* FSAA Lockup issues on many makes of 6000 cards. Problems with voltage
+regulation not worked out until final retail revisions. Common issue. symptoms consist of random lockups when using any FSAA settings. Currently no workaround</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Power supply / video card burnout issues related to use of non-3dfx type
+power supplies. (Internal hookup recommended)</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* VSA-100 chip short life expectancy issues when clocked over 183mhz.</font></p>
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">NOTE- I have
+had zero problems running V5-6000 on BX based Intel boards.</font></p>
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Trivia- The
+number of these boards made is unknown at this time, but there is a notable
+number in circulation.</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS">3400-A3 Series FAQ and data sheet</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_6.jpg" width="595" height="214"></font></p>
+<p>&nbsp;</p>
+<p><font size="2" face="Comic Sans MS">* x4 VSA-100 processors default clocked at 183 or 166mhz (depending on RAM and BIOS)<br>
+* 128mb of 5.4ns or 6.0ns SDRAM<br>
+* HiNT SLI bridge chip<br>
+* Newer style 'Voodoo Volts' (+12v) (Ground) power supply<br>
+* Internal power (+12v) (Ground) hookup capable</font></p>
+<p><font size="2" face="Comic Sans MS">The Revision 3 series of voodoo 5 6000 cards were the models to have gone
+through the most updates and changes for their make of cards. Many more of these were made than previous models, and many of the cosmetic changes
+and improvements done throughout the 6000's history can be seen here. Operation and
+stability greatly varies with this series from card to card (the later revision, the better) Reports from these cards have been from %100
+operational, to non-functional for many different reasons.</font></p>
+<p><font size="2" face="Comic Sans MS">Known issues:</font></p>
+<p><font size="2" face="Comic Sans MS">* Motherboard chipset compatibility issues. non-video POST beeps reported
+on various early 'Intel' and 'SiS' based motherboards. 'VIA' chipset based motherboards
+recommended.</font></p>
+<p><font size="2" face="Comic Sans MS">* FSAA Lockup issues on many makes of 6000 cards. Problems with voltage
+regulation not worked out until final retail revisions. Common issue. symptoms consist of random lockups when using any FSAA settings.</font></p>
+<p><font size="2" face="Comic Sans MS">* Power supply / video card burnout issues related to use of non-3dfx type
+power supplies.</font></p>
+<p><font size="2" face="Comic Sans MS">* VSA-100 chip short life expectancy issues when clocked over 183mhz.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">NOTE- Not all boards have
+&quot;flap&quot; shown in picture above, most of the time it is snapped off
+after the boards are finished.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">NOTE- I have had zero
+problems running V5-6000 on BX based Intel boards.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">Trivia- Several hundred
+of these boards are known to have been made, but noted to have flaws.</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS">3700-A Series FAQ and data sheet</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v6k_ruler.jpg" width="596" height="290"></font></p>
+<p align="left">&nbsp;</p>
+<p><font size="2" face="Comic Sans MS">* x4 VSA-100 processors default clocked
+at 166mhz<br>
+* 128mb of 6ns SDRAM<br>
+* HiNT SLI bridge chip<br>
+* Newer style 'Voodoo Volts' (+12v) (Ground) power supply<br>
+* Internal power (+12v) (Ground) hookup capable</font></p>
+<p><font size="2" face="Comic Sans MS">Several hundred of these cards were made, but did not see the
+light of day and instead were sold to a third party graphics vendor for use, making them almost completely unavailable to the general public. Most if not
+all instability and or operational issues had been worked out by this revision type. If your lucky enough to own an operational make of this series, CONSIDER
+YOURSELF LUCKY!</font></p>
+<p><font size="2" face="Comic Sans MS">Known issues:</font></p>
+<p><font size="2" face="Comic Sans MS">* Possible motherboard chipset compatibility issues. 'VIA' chipset based
+motherboards recommended.</font></p>
+<p><font size="2" face="Comic Sans MS">* FSAA Lockup issues on many makes of 6000 cards. Problems with voltage
+regulation not worked out until final retail revisions. Common issue. symptoms consist of random lockups when using any FSAA settings.
+Fixed with PCI rework, see PCI rework notes below.</font></p>
+<p><font size="2" face="Comic Sans MS">* Power supply / video card burnout issues related to use of non-3dfx type
+power supplies.</font></p>
+<p><font size="2" face="Comic Sans MS">* VSA-100 chip short life expectancy issues when clocked over 166mhz.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">NOTE #1- Have had zero
+problems running V5-6000 on BX based Intel boards.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">NOTE #2- I disagree with
+short VSA-100 chip life running over 166mhz, the design draft for the VSA-100
+chip was to be run at 183 mhz! The only reason the boards were run at 166mhz was
+the mistaken thought that the high speeds were causing instability during Anti-Aliasing
+mode use and this turned out to not be true. The early boards have fast ram
+reflecting the early desire to run at 183mhz per spec. By the time of the
+3600-3700 boards the VSA-100 manufacturing had settled down and was starting to
+mature making chances of chip burn out unlikely.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">Trivia- Several hundred
+known to have been made and considered the best of all the revisions.</font></p>
+
+<p><font size="2" face="Comic Sans MS" color="#00FF00">Hank Semenec
+quotes-&quot;The 3700 card is also populated with A3
+revision silicon, which fixed several bugs. The memory is -6 Hyundai. Feedback to voltage controller was fixed and power supply noise to display PLL was corrected.&quot;</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS">3900-A Series FAQ and data sheet</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v6k_3900.jpg" width="600" height="342"></font></p>
+<p align="left">&nbsp;</p>
+<p align="left"><font size="2" face="Comic Sans MS">* x4 VSA-100 processors default clocked at 166mhz<br>
+* 128mb of 6ns SDRAM<br>
+* HiNT SLI bridge chip<br>
+* Newer style 'Voodoo Volts' (+12v) (Ground) power supply<br>
+* Internal power (+12v) (Ground) hookup capable</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">Very little is known about
+the &quot;3900&quot; series of boards or why they came into being. The board
+shown above is one of two known to exist, the engineer who provided the board
+indicated it was from &quot;a small run&quot; made on October 25th 2000. The
+engineering tags indicate it is the first prototype of the 3900 series and has a
+12 layer PCB.&nbsp;</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">As an electronics laymen I
+know one reason PCB thickness is increased is to reduce electrical signal noise,
+the thicker PCB of this revision may have been a shotgun attempt to quash the
+instability when running in 2/4/8 Anti-Aliasing modes.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Trivia- A
+former employee of 3dfx indicates that typically when a batch of engineering
+samples were done that usually 10 were run off but never more then 20. So
+chances are that 10-20 of this revision were made back in October of 2000, but
+as to how many remain is still a mystery.</font></p>
+
+<p align="left"><font color="#00FF00" face="Comic Sans MS" size="2">This is the
+last known revision of the V5-6000, 3dfx closed doors 45 days after this run was
+completed.</font></p>
+
+<hr size="6">
+<p align="left"><font size="2" face="Comic Sans MS">Internal PCI bus rework</font></p>
+
+<p align="center"><a href="trivia/trivia_v6k_12.jpg" target="_blank"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_13.jpg" alt="Click for larger image in new window" width="400" height="153"></font></a></p>
+
+<p align="center"><font size="2" face="Comic Sans MS">(click for larger image in
+new window)</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Background- The V5-6000 has
+a fundamental flaw in the board design; When the PCB was laid out, the internal
+routing for the PCI bus traces were run against the VSA-100 2.9 V core voltage plane.
+The PCI bus refers to the internal network that the VSA-100 chips and HiNT chip passes data back
+and forth. The PCI traces do not have reliable signal return, it is like
+transmitting signal on a single wire without a ground reference. The most noted issue was
+board instability when running in anti-aliasing modes, the noise on the bus
+would cause crashes and lockups. One attempted fix was to lower the VSA-100
+speeds from 183 mhz to 166 mhz, unfortunately this still did not address the
+issue and the problem remained .</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">The &quot;PCI rework&quot;
+as it is known is a fix by ex-3dfx engineer Hank Semenec to bring stability to
+the V6K so it can function in all modes. The rework applies to PCB versions
+210-0391-001-A and 210-0391-001-A3, it also might work on other revisions but
+has not been tested. The fix was not suitable for production use as it disables
+a circuit that compensates for process shift in the VSA-100 silicon from production
+lot to production lot. It changes the PCI clock alignment with respect to
+control and data signals from the HiNT bridge to VSA-100's, it gives more setup
+time for the signals.&nbsp;</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">The actual hardware changes
+involve adding 4.7k resistors at locations RR540, R589, R717, R714 and changing
+the 22ohm resistors to 0 ohm resistors at the following locations – R734,
+R743, R735, R745. Hank indicated it took him about 60 hours of time over a 3
+month period to come up with the fix and walks a fine line between working and
+not. Hank indicated another shift in the PCI clock as small as 1 nano-second
+would render the board non-functional.</font></p>
+
+<p align="center"><a href="trivia/trivia_v6k_21.jpg" target="_blank"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_20.jpg" alt="Click for larger image in new window" width="400" height="265"></font></a></p>
+
+<p align="center"><font size="2" face="Comic Sans MS">(click for larger image in
+new window)</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">The PCI rework does not work all the time, so there is a second level to it, the clock line to chip 1 has to be shortened, that is why sometime there is a
+wire added to the back of some boards.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Hank Semenec
+quotes- &quot;3DFX originally thought that the chips were not stable at 183 so they decided to ship at 166, that is why rev A has -6 memory. Well, the problem was not on memory but on secondary PCI bus, so going lower did not help.&quot;</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Hank Semenec
+technical quotes- This rework changes secondary PCI clock alignment and timing,
+to improve timing margin. Boards that used to fail within 30 seconds to 2
+minutes completed over night runs on Quake 3 and (RWB2.3.2) GVT demo loop at
+4xFSAA and 8xFSAA.</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Hank Semenec
+technical quotes- &quot;The high speed current return path runs directly under
+each trace, the reference plane must be GROUND at IO voltage (3.3V)</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Hank Semenec
+technical quotes- (In regards to PCI rework suitability for other revisions) I
+would have to check the resistor positions, they will be located in the same
+spot but with different reference designators.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#FFFFFF">The 3700-A with the &quot;PCI
+rework&quot; is a solid performer with robust stability, pity the underlying problem was not found sooner.&nbsp; The two 3700 boards I own with the PCI
+rework are dead stable at 166-183 mhz under any anti-aliasing mode, screen
+resolution or color depth I have tried.&nbsp;</font></p>
+
+<hr size="6">
+<p align="left"><font size="2" face="Comic Sans MS">Internal Power Guide &amp;
+power supplies</font></p>
+
+<p align="left">&nbsp;</p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_23.jpg" width="590" height="322"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">One major obstacle into
+getting a V5-6000 up in running is the distinct lack of Voodoo Volts available
+to power the card. As luck would have it someone at 3dfx must have considered
+powering the boards from an internal source and all Revision 2+ boards have a
+spot for an internal connector. If you have an &quot;Intel&quot; revision board
+there is no internal power location, but chances are the board doesn't function
+anyway.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Your job then is simple: All
+you have to do is provide the proper 12V+ and ground connections and you will be
+ready for some pixel pushing operation.</font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_14.jpg" width="590" height="203"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">There are two ways you can
+go about this; you can either solder internal power supply wiring directly to
+the board or add terminals of some sort for a neater, more robust connection. I prefer
+the terminals myself as they have more contact points and look neater. This
+really isn't rocket science in either case if you can handle a soldering iron.
+You want to take a Molex connector and run the black leads (ground) to the GND
+pin location and the yellow leads (12+ volts) to the +12V pin location. It's
+best to use two wires for both locations to make sure you have adequate current
+path, 16 gauge wire is best if you can find it but 18 gauge will work in a
+pinch.&nbsp;</font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_25.jpg" width="500" height="252"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Hank Semenec indicates his
+leads come from a ATX power supply to P4 Motherboard power adapter cable. The P4
+motherboards have a mandatory square 4 pin power connector that is required for
+operation, hence the adapter for ATX power supplies missing them. A quick <a href="http://www.google.com/search?hl=en&q=P4%2C+molex%2C+adapter+cable" target="_blank">Google
+search</a> shows many vendors with these cable for sale at a few bucks a pop.
+Lop the 4 pin plug off, solder direct to the board or add eyelets and you are
+ready to go.</font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_24.gif" width="341" height="290"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Terminals can be obtained
+from Keystone Electronics Corp. and the direct link to product is <a href="http://www.keyelco.com/products/specs/spec68.asp" target="_blank">here,</a>
+part number 8191. Eyelets for the wiring can be obtained from Radio Shack or any
+other supply store. If using eyelets make sure the crimp connections are tight
+or solder the wiring to the eyelets.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">A note on
+required power supplies</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">There is a lot of rumor and
+speculation regarding what constitutes an acceptable power supply for use with a
+V5-6000 modified for use without a Voodoo Volts. Lets look at the known facts
+and separate them from fiction ;-)</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">1) What is the *maximum*
+amount of current that the AGP x2 spec calls for? 25 watts.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">2) What is the *maximum*
+rated current for the later Voodoo Volts? 55 watts.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">55 + 25 watts = 80 watts or
+6.67 amps @ 12 volts.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Now mind you no electrical
+engineer in there right mind builds a part to be operated at 100% like the above
+scenario. Typically 80-85% is the industry norm for such things and if you
+subtract 15-20% off of 80 watts you come up with the number 64-68 watts of power
+drawn maximum. This dovetails nicely with the testing done by another site
+showing a 3700-A pulling 48 watts maximum through just the Molex connector
+running to the V6K and the reported 60 watt maximum total draw noted in
+interviews with 3dfx employees.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">So what does
+all this technical gibberish mean to you?&nbsp;</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Well since the later Voodoo
+Volts is rated 4.6 amps at 12 volts (55 watts) all you need is a power supply
+that will provide the same amount of amps at the Molex connector. Checking the
+specs of an Enhance Invasion 460 W show the 12 volt feeds capable of supplying a
+minimum of 14 amps! This is far in excess of what is required to power a
+V5-6000, indeed the latest specs for the Nvidia 7800 GTX call only for a 385
+watt power supply. My advice to you is to check to and see what your power
+supply can provide on one of the 12 volt lines, if it is 5 amps or greater then
+you will should have no problems.&nbsp;</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">My personal experience with
+a number of 3700-A's show them running flawless with as little as a 210 watt
+power supply on a Pentium 800 system running demo loops for hours on end. Of
+course this is a minimal system configuration with just 2 hard drives, sound
+card and network card but it clearly shows that burly 400+ power supplies are
+not a requirement for proper operation even with the fastest available CPU (AMD
+Barton 3000+ @ 74 watts) that will run with a V6k.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Cheap insurance for a rare
+card yes, cause for doom and gloom, no.</font></p>
+
+<hr size="6">
+<p align="left"><font size="2" face="Comic Sans MS" color="#FFFFFF">Motherboards</font></p>
+
+<p align="left"><font face="Comic Sans MS" size="2" color="#FFFFFF">For use with a
+&quot;0700&quot; or &quot;1500&quot; the only motherboard I have luck with so
+far has been the Abit VA6, under Windows 98 using the 7-7-2000 driver set from
+3dfx.&nbsp; Tom
+reports success with a MSI KT3 Ultra-ARU under Windows 98 and Gino reports the
+Tyan Tiger MPX S2466 works as well with &quot;1500&quot; boards.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">For the other revisions,
+most Intel PII and PIII
+chipsets are safe as are the VIA KT-266 and KT-333* chipsets. See note below
+about checking individual boards before use! I'm trying to build a database of
+motherboards here to take the guesswork out as much as possible.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">These are boards that I have
+personally tested with a 3700-A:</font></p>
+
+<div align="center">
+  <center>
+  <table border="1" width="80%">
+    <tr>
+      <td width="20%" align="center"><font size="2" face="Comic Sans MS">Name</font></td>
+      <td width="20%" align="center"><font size="2" face="Comic Sans MS">Chipsets</font></td>
+      <td width="34%" align="center"><font size="2" face="Comic Sans MS">Notes</font></td>
+    </tr>
+    <tr>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">Abit
+        BX6, BH6</font></td>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">Intel
+        BX</font></td>
+      <td width="34%"><font color="#00FF00" size="2" face="Comic Sans MS">3.3V
+        only, 1000 mhz+ support, Win98SE &amp; 3dfx reference drivers.</font></td>
+    </tr>
+    <tr>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">Intel
+        Seattle BX2</font></td>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">Intel
+        BX</font></td>
+      <td width="34%"><font color="#00FF00" size="2" face="Comic Sans MS">3.3V
+        only, 550 mhz CPU max, Win98SE &amp; 3dfx reference drivers</font></td>
+    </tr>
+    <tr>
+      <td width="20%"><font color="#FF0000" size="2" face="Comic Sans MS">MSI-KT3
+        Ultra2 R</font></td>
+      <td width="20%"><font color="#FF0000" size="2" face="Comic Sans MS">VIA
+        KT-333</font></td>
+      <td width="34%"><font color="#FF0000" size="2" face="Comic Sans MS">MINE
+        DID NOT SUPPORT 3.3V!</font></td>
+    </tr>
+    <tr>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">Epox
+        8K3A+</font></td>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">&nbsp;VIA
+        KT-333/VT8233A</font></td>
+      <td width="34%"><font color="#00FF00" size="2" face="Comic Sans MS">Barton
+        3000+ support, AGP voltage reporting on boot screen! Very fast and
+        stable with excellent hardware monitoring. Win98SE &amp; 3dfx reference
+        drivers.</font></td>
+    </tr>
+  </table>
+  </center>
+</div>
+<p align="center"><font color="#00FF00" size="2" face="Comic Sans MS">IMPORTANT
+NOTE ON CHIPSETS!!&nbsp;</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Just because
+a particular motherboard has a chipset that supports the 3.3 AGP voltage the
+3dfx boards require doesn't mean the motherboard automatically supports 3.3 volt
+cards! I have seen several KT-333 chipset motherboards that did NOT support 3.3v
+AGP cards, its up to the board maker to do so or not even if the chipset is
+capable. It's very import to follow up and check via the manufactures specs
+and with other V5-6000 owners! Running a 5000/5500/6000 on motherboard that
+doesn't properly support the board will fry it.&nbsp;</font></p>
+
+<p align="left"><font color="#FFFFFF" size="2" face="Comic Sans MS">Here are a
+list of motherboards that have been sent in by readers, note that I have not
+tested these so can't say for sure. Please double check before proceeding!&nbsp;</font></p>
+
+<center>
+<table border="1" width="80%" height="547">
+  <tr>
+    <td width="20%" align="center" height="18"><font size="2" face="Comic Sans MS">Name</font></td>
+    <td width="20%" align="center" height="18"><font size="2" face="Comic Sans MS">Chipsets</font></td>
+    <td width="34%" align="center" height="18"><font size="2" face="Comic Sans MS">Notes</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ABIT BE6-II
+      REV 2.0</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel BX</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">Celeron 1GHz
+      Coppermine &amp; 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ABIT
+      KT7A&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT133a</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">ABIT SA7</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">SiS
+      645DX</font></td>
+    <td width="34%" height="19"><font color="#FFFF00" size="2" face="Comic Sans MS">Reported
+      fine with 1 2600, but lock ups with 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ABIT
+      KD7E&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">Albatron
+      KX400+ Pro</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333 </font></td>
+    <td width="34%" height="19"><font face="Comic Sans MS" size="2">BIOS R106b,
+      V6K 3500-A3</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ASUS
+      P2L97&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel LX</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">P2/Celeron</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ASUS
+      P2B&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel BX</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">P2/P3/Celeron</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ASUS P3C-E&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel i820</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">Pentium 3
+      system, rambus</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">ASUS
+      P3B-F&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">Intel BX</font></td>
+    <td width="34%" height="19"><font color="#FFFF00" size="2" face="Comic Sans MS">Reported
+      works well with a 2600 board, but there are multiple reports of no
+      operation with 3700. One user noted that V6K &amp; motherboard works with
+      bios 1.006 but not 1.008</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Chaintech
+      CT-7VJL</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">EPOX
+      8K7A+&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">AMD 761</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">EPOX 8K5A2</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">EPOX 8K5A2+</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">Reported
+      runs with Barton 3000+ &amp; 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">EPOX 3VCA2+</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT133a</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ECS
+      K7S5A&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">SIS 735S</font></td>
+    <td width="34%" height="19"><font face="Comic Sans MS" size="2">AMD Duron/T-bird
+      200/266 bus &amp; V6K &quot;3700&quot;</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">ECS K7VTA3</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2" color="#FFFF00">VIA
+      KT266-KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">Caution-
+      It's been noted that this part number has been made in several different revisions
+      with different chipsets. Compatibility not certain depending of revision.
+      1.x tested ok with 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">GIGABYTE
+      7VTXE&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT266</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">GIGABYTE
+      7VRX(P)&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">GIGABYTE
+      GA-7DX&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">AMD 761</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">INTEL
+      D815EEA2&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel 815E</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">Intel P3</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel OR840</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel 840</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">Pentium 3</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">IWILL
+      KK266+&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT266</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">JETWAY VB266</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">VIA KT266</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">MSI
+      KT3-UltraARU</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">KT333</font></td>
+    <td width="34%" height="19"><font face="Comic Sans MS" size="2">AMD system.
+      V6K &quot;3700&quot;&nbsp;</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">MSI 7MS6561</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">SIS 745DX</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">SOYO DRAGON&nbsp;
+      ULTRA&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Shuttle
+      AK-35 GT2</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">TYAN DUAL XP
+      S2466N TIGER MPX&nbsp; &nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">AMD 760 MPX</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD system
+      dual CPU</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">QDI Kudoz 7</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">KT333</font></td>
+    <td width="34%" height="19"><font face="Comic Sans MS" size="2">AMD system,
+      V6K &quot;3700&quot;</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"></td>
+    <td width="20%" height="19"></td>
+    <td width="34%" height="19"></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">All
+      P4 Motherboards&nbsp;</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">All</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">No
+      3.3 Volt AGP support</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">ASUS
+      TUV4X&nbsp;</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">VIA
+      VT82C694T</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">MODEL
+      REPORTED INCOMPATIBLE</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">ASUS
+      CUBX-L&nbsp;</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Intel
+      BX</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">MODEL
+      REPORTED INCOMPATIBLE</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">DFI
+      SIS 645DX:&nbsp;</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">SIS
+      645DX</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Lock
+      ups with 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="1"><font color="#FF0000" size="2" face="Comic Sans MS">Intel
+      using Intel 815EP</font></td>
+    <td width="20%" height="1"><font color="#FF0000" size="2" face="Comic Sans MS">All</font></td>
+    <td width="34%" height="1"><font color="#FF0000" size="2" face="Comic Sans MS">MODEL
+      REPORTED INCOMPATIBLE</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Intel
+      GX Dual PIII 450MHz</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Intel
+      GX</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">No
+      VGA on boot with 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">MSI
+      MAX REV.2</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">SIS
+      645DX:</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Lock
+      ups with 3700&nbsp;</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">QDI
+      ADVANCE 10B</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">VIA
+      VT82C694X Apollo PRO133A</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Lock
+      ups with 3700</font></td>
+  </tr>
+</table>
+</center><p align="left"><font size="2" face="Comic Sans MS">Please note that it
+has also been reported that it makes a difference which revision of 6000 you
+have. Some 6000's have reportedly worked on a given motherboard while another
+revision might not, so compatibility may vary.</font></p>
+
+<p align="left"><font color="#FF0000" face="Comic Sans MS" size="2">It's
+important to STRESS that you must NOT overclock the AGP/PCI bus as it is a sure
+fire way to piss off the HiNT chip and leave you with a DEAD V5-6000!!!! 66 mhz
+is what it was designed for and you should not exceed that at any time if you
+value your V6K.&nbsp;</font></p>
+
+<hr size="6">
+<p align="left"><font face="Comic Sans MS" size="2">AGP2PCI Adapter</font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_15.jpg" width="500" height="338"></font></p>
+
+<p align="left"><font face="Comic Sans MS" size="2">Now I'm not sure 100% what
+the attraction is of this adapter, but since a few V6K owners are using it I
+thought it would be prudent to include.&nbsp; In theory it allows you to run the
+V6K on ANY motherboard with a PCI slot but that limits you to a PCI spec 33 mhz
+bus.&nbsp; Unless of course your overclocking the machine (and need to run card at
+lower bus speed to keep from blowing HiNT chip to pieces) or have a
+motherboard with a PCI-x slot which will run at 66 mhz.&nbsp;</font></p>
+
+<p align="left"><font face="Comic Sans MS" size="2">I'll try to obtain more
+information, this piece is only available through vendors in Japan.</font></p>
+
+<p align="left"><font color="#00FF00" face="Comic Sans MS" size="2">Note- The
+V6K works properly under Win98/ME with this adapter utilizing the reference 3dfx drivers
+but not under
+Win2000/XP with current available drivers.&nbsp; Under 2000/XP the V5-6000 will
+only operate in single chip mode sources report, I'm told this is being looked into.</font></p>
+
+<p align="left"><font face="Comic Sans MS" color="#00FF00" size="2">Note- It's
+been noted by one user he has utilized this adapter on an Abit NF7-S revision 2
+(Nvidia nForce 2 chipset &amp; Athlon XP) and a MSI K8T NEO revision 1 (VIA
+KT-800 &amp; Athlon 64) with no problems.</font></p>
+
+<hr size="6">
+<p align="left"><font face="Comic Sans MS" size="2">In the BIOS settings,
+disable the following-&nbsp;</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">Video BIOS shadow or cache</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">VGA palette snoop or DAC
+snoop</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">Hidden refresh</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">Byte Merge</font></p>
+<p align="left"><font size="2" face="Comic Sans MS"> spread spectrum clocking</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">While your in the BIOS see
+if it has hardware monitoring of the AGP voltage and note if it is at the
+correct 3.3 volts required.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Hank Semenec
+quotes- &quot;In the future make also sure that the spread spectrum clocking is turned off! The PCI PLLs in
+VSA-100 jitter a lot and spread spectrum is not helping.&quot;</font></p>
+
+<hr size="6">
+<p align="left"><font face="Comic Sans MS" size="2">Drivers</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">If using Windows 95/98 I
+have had no problems at all running the last 3dfx reference drivers. These
+drivers are also for use if your operating system is Windows ME but I have no
+information on how well the card runs under that operating system.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">If running Windows 2000 or
+XP there are several third party drivers available from <a href="http://www.3dfxzone.it" target="_blank">www.3dfxzone.it</a>&nbsp;</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_6000_properties.jpg" width="436" height="468"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">The 3dfx VSA-100 reference
+drivers for Win95/98 will identify the card as a Voodoo5 6000 PCI, this is
+normal and no cause for concern. Some third party drivers address this issue
+which is strictly cosmetic.</font></p>
+
+<hr size="6">
+<p align="left"><font face="Comic Sans MS" size="2">Popped diodes</font></p>
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_26.jpg" width="349" height="284"></font></p>
+<p align="center"><font face="Comic Sans MS" size="2">On some V6K it's noted
+that the diodes shown above are damaged.</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">According to Hank Semenec
+the diodes are there to prevent latchup from incorrect power sequencing. It
+keeps the FETs opened to the GND from core plane and the DIODES are connected to
+3.3V and core plane, you get a short and burn up the FETs and DIODES.</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">The diodes pop due to a
+faulty power supply regulation chip not starting up. If the diodes are blown,
+then the SAMTECH power regulator must be replaced along with 8 transistors
+before replacing the damaged diodes.</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">Reverse polarity to the
+board will cause the regulator to blow, I'm trying to find out now if anything
+else will too.</font></p>
+
+<hr size="6">
+<p align="left"><font size="2" face="Comic Sans MS">V6K Trivia (Some from Hank
+Semenec, ex-3dfx troubleshooter and lab rat)</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">1) Daytona related - 3dfx had
+plans to make a V5-6000 utilizing Daytona chips. The Daytona chip was made with
+a smaller micron die process with lower power consumption and lower cooling
+requirements. The Daytona chips would run easily at 250+ mhz.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">2) Color banding in 32bit
+color modes- The color banding issue is well known. The problem is that V5 6000
+uses analog SLI and it was necessary to divide the final RGB result by 2 in
+4xFSAA. If the division was not done then the final RGB out put would be 1.4V,
+double the allowed .7Volts.&nbsp; Divide
+by 2 in binary is shift right, so your 8 bit number becomes 7 bits only. b'1111
+1111 becomes b'0111 1111. If you load the traditional 8 bit Gamma table you will
+run into trouble. The Gamma table has to be computed for 7 bits with 8th bit MSB
+ignored. I believe the problem was fixed already in Amigamerlin driver set 3.0</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">3) Another problem that exists is noise on DAC output from
+chip 4, there is a work
+around for that too. You can notice noise at fastest setting when all the chips are driving
+RGB.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">4) I have to state this again, please do not flash the cards if they are working. 3DFX cards went through a bunch of different memory
+manufacturers, the cycle based timing in DramInit0 was adjusted to support that memory.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">5) The backplate for the
+V5-6000 &amp; V5-5500 is the same except for the hole added for the Voodoo Volts
+connector. The V4-4500 backplate is close but the upper support hole is in the
+wrong location.</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_22.jpg" width="590" height="164"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">6) Speaking of backplates- A
+few of the later V5-6000 floating around have been spotted with the early backplates
+installed. Clearly 3dfx either had not gotten around to producing the later
+backplate at the time the board was sent off for review or they were just using
+up the early backplates that were still on hand.</font></p>
+
+<p align="center"><a href="trivia/trivia_v6k_17.jpg" target="_blank"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_18.jpg" width="400" height="266"></font></a></p>
+
+<p align="left"><font face="Comic Sans MS" size="2">Quantum3D obtained the
+rights for using VSA-100 chips under SLI mode right before 3dfx closed their
+doors. But they never officially sold any systems with V5-6000 installed, just
+the AA5 systems with the 8 way AAlchemy boards. However Quantum3D DID use some
+V5-6000's at trade shows to show how anti-aliasing worked to customers as the
+screenshot above shows. (click for larger image)</font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_16.jpg" width="295" height="206"></font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2">Actual image of V5-6000
+box from 3dfx website, 2000.</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v5_fans.jpg" width="500" height="345"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">One interesting item related
+to the &quot;Intel&quot; revision V6K is this prototype fan set. It was obtained
+from a former engineer who indicated that a very small number of them had been
+made but none had ever been mounted to a board. It's not terribly surprising as
+it is a massive, burly piece and due to it's configuration only fits the
+&quot;Intel&quot; revision boards, which 3dfx worked with for only a short
+period of time.</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v6k_3700_hs.jpg" width="600" height="391"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Unable to resist temptation
+and leave such a magnificent piece of hardware lying around, I sent the fan
+assembly to the patron saint of V6K's and had it installed. The V6K it is fitted
+to is a 3700-A with full PCI rework and worked perfect after a little massaging.
+Four of the feature connector pins up top had to be removed and a notch ground
+to clear the BIOS chip.</font></p>
+
+<hr size="6">
+<p align="center"><font face="Comic Sans MS" size="2">Thanks to those the
+contributed information, suggestions and proofing for the V6K FAQ, in no particular
+order: Hank Semenec, V-Man, Logical Madness, Oscar, Omega_Supreme, Jiri Soucek,
+Chosen_One, O.B. Kenobi, Thandor and those that made contributions via posts on various 3dfx forums.</font></p>
+
+<hr size="6">
+<p align="center"><a href="../3dfx.1.html" target="_top"><font face="Comic Sans MS" size="2"><img border="0" src="logos/black_v6k_logo.jpg" alt="Click the V5-6000 to enter site through main page." width="125" height="44"></font></a></p>
+
+</body>
+
+</html>

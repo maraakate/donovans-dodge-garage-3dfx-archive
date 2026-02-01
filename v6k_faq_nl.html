@@ -1,0 +1,730 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>TDG-3dfx-V5-6000 FAQ</title>
+</head>
+
+<body bgcolor="#000000" text="#FFFFFF" link="#00FF00" vlink="#00FFFF">
+
+<p><font face="Comic Sans MS" size="3">De V5-6000 FAQ</font></p>
+<p>
+<a href="v6k_faq.htm"><font size="2" face="Comic Sans MS"><img border="1" src="logos/american_flag.gif" alt="Engelse versie" width="40" height="28"></font></a></p>
+
+<p><font size="2" face="Comic Sans MS">Deze FAQ pagina gaat over de geschiedenis en de technische details van de 3dfx Interactive, Inc. Voodoo 5 6000.</font></p>
+<p><font face="Comic Sans MS" size="2">Opmerking: Er kunnen enige fouten inzitten omdat ik (Sebastiaan Jansen, Thandor) niet alles correct kon vertalen. Bij twijfel graag de originele, Engelstalige FAQ raadplegen. Zeker bij de technische details is het verstandig om de originele FAQ te bekijken.</font></p>
+<p><font face="Comic Sans MS" size="2">De oude 'V5-6000 group message board' is
+hier: <a href="http://p068.ezboard.com/bvoodoo56000resourcegroup" target="_blank">http://p068.ezboard.com/bvoodoo56000resourcegroup</a></font></p>
+<p><font face="Comic Sans MS" size="2">Aanmelden en posten!</font></p>
+<p><font face="Comic Sans MS" size="2">Feedback, suggesties, correcties en overige informatie is welkom. Stuur gerust een <a href="mailto:garydonovan@hotmail.com">e-mail.</a> (In het Engels
+beantwoorden)</font></p>
+<p><font size="2" face="Comic Sans MS">Deze Nederlandse FAQ is vertaald door Sebastiaan Jansen (Thandor).</font></p>
+<hr size="6">
+
+<p><font size="2" face="Comic Sans MS">Geschiedenis- De VSA-100 chips zijn geïntroduceerd tijdens de Comdex '99 computer hardware show welke op 17 November 1999 plaatsvond. Er werden destijds 3 kaarten tentoongesteld, een 4500, 5500 en een 6000. Alledrie de kaarten waren niet instaat om te werken, ze diende dus ook alleen maar als 'showmodel'</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_2.jpg" width="579" height="375"></font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS">&nbsp;De Comdex'99
+V5-6000 was een 'showmodel' dat niet in staat was om te functioneren.</font></p>
+
+<p><font size="2" face="Comic Sans MS">Trivia #1- Een Japanse tech site heeft de Comdex '99 per ongeluk V5 6500 genoemd. 3dfx documenten van vóór en ná Comdex '99 spraken over de V5-6000.</font></p>
+
+<p><font size="2" face="Comic Sans MS">Trivia #2- De 6000 was al in het begin van de VSA-100 familie gepland. 3dfx was de stroomvoorziening voor de Voodoo 5 6000 al aan het testen in de 36ste week van 1999. Dat is 10 weken vóórdat de eerste, op VSA-100 gebaseerde, videokaart werd tentoongesteld op Comdex '99. Bedenk dan ook dat die eerste kaarten nog niet eens werkten!</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_3.jpg" width="597" height="271"></font></p>
+
+<p><font size="2" face="Comic Sans MS">Trivia #3- Er zijn maar 2 Comdex '99 Voodoo 5 6000's bekend voor, zoals een engineer het noemde : "the dog and pony show". De kaarten waren alleen bedoeld voor foto's totdat de échte Voodoo 5 6000 gemaakt werd. Hierboven wordt een Comdex '99 Voodoo 5 6000 tentoongesteld met een tweetal onbewerkte Voodoo 3 3000 heatsinks.</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_1.jpg" width="595" height="378"></font></p>
+
+<p><font size="2" face="Comic Sans MS">Trivia #4- De Comdex '99 kaart was een nep PCB met hier en daar wat chips erop. De onderdelen hebben geen verbindingen met elkaar ('traces op het PCB'). Zelfs de contactpuntjes van de AGP connector gaan niet verder.</font></p>
+
+<p><font size="2" face="Comic Sans MS">Trivia #5- De Comdex '99 kaarten hebben 4 Voodoo 3-3500 chips! Daarom zaten er ook VSA-100 stickers op de chips, zo kon niemand zien dat er 3500 chips op zaten.</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS">Voodoo Volts- De originele V5-6000 heeft een externe stroomvoorziening.
+De reden is simpel, in 1999-2000 hadden de meeste PC's een voeding van ongeveer 200 watt. Vergeleken met de huidige voedingen van 400W of meer is dat bar weinig. De Voodoo 5 6000 trekt op volle belasting ongeveer 50 of 60 watt. Om te zorgen dat die stroom goed geleverd werd heeft 3dfx gekozen voor de externe stroom voeding. Hieronder worden twee versies van de externe voeding weergegeven. Één is voor de eerste kaarten met een 4 pins connector, de ander is voor de latere kaarten met één enkele pin met 'ground' aan de buitenkant van de connector. In beide gevallen leveren de voedingen +12V en een 'ground'.</font></p>
+<p><font size="2" face="Comic Sans MS">Heb je geen voeding om de Voodoo 5 6000 mee te draaien ? Zie de sectie hieronder welke laat zien hoe je de interne stroomvoorziening van de Voodoo 5 6000 kunt gebruiken.</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_7.jpg" width="499" height="220"></font></p>
+<p align="center"><font size="2" face="Comic Sans MS">Close up van de oude en de nieuwe power connector van de Voodoo 5 6000.</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_11.jpg" width="337" height="201"></font></p>
+<p align="center"><font size="2" face="Comic Sans MS">Close up van de oude en de nieuwe power connector van de Voodoo Volts.</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_9.jpg" width="519" height="480"></font></p>
+<p align="center"><font size="2" face="Comic Sans MS">Oude Voodoo Volts (Celestia,
++12V met 10 ampère) met Intel Revision 1 Voodoo 5 6000.</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_19.jpg" width="496" height="203"></font></p>
+<p align="center"><font size="2" face="Comic Sans MS">Schema van de pin lay-out van de oude
+Voodoo Volts</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_8.jpg" width="498" height="461"></font></p>
+<p align="center"><font size="2" face="Comic Sans MS">Nieuwe &quot;single
+pin&quot; Voodoo Volts, (Ault inc., rated 12 volts @ 4.6 ampère)</font></p>
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Note- Niet alle voedingen hebben het 3dfx logo, diegene die er wel één hebben zijn vaak gebruikt voor de media of voor foto's.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Note- Een <a target="_blank" href="http://www.x86-secret.com/articles/divers/v5-6000/v56kgb-6.htm"> hardware
+site</a> heeft de V5-6000 getest en ontdekte dat de kaart 48 watt trok via de interne molex stroomvoorziening (Onder 'full load').
+Uiteraard gaat er ook nog stroom door het AGP slot voor andere onderdelen van de kaart. Volgens de specificaties kan AGP1x/2x maximaal 25W leveren. De eerder genoemde 50 á 60 watt klopt dus aardig.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Note- In een interview met Scott Sellers van 3dfx in September 2000 werd er verteld dat de Voodoo 5 6000 50 watt trekt. Gebaseerd op hetgeen wat ik gehoord heb trekt de oude, hoger geklokte 183MHz kaart 60W en de latere, lager geklokte 166MHz variant 50W?</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">&nbsp;Quote
+van voormalig STB medewerker: Het tweede design voeding was afgekeken van de Galileo dual flat panel monitoren dat de 'Specialized Technology Group' (onderdeel van STB) ontworpen had. We hadden ze op voorraad dus konden we ze zo gebruiken. De eerdere modellen hadden een 3dfx sticker over het STB logo.</font></p>
+
+<hr size="6">
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Voodoo Volts
+'dynamic load testing' Voodoo3 kaart</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v5_pb.jpg" width="590" height="219"></font></p>
+
+<p align="left"><font color="#FFFFFF" size="2" face="Comic Sans MS">Bewijs dat de Voodoo 5 6000 niet op het laatste moment verzonnen is, is hier te zien : Je ziet een 'Voodoo Volts dynamic load test' kaart met een PCB Datum van 36-99! De datum van deze kaart is 8 weken ouder dan ELKE ANDERE VSA-100 engineering sample.</font></p>
+
+<p align="left"><font color="#FFFFFF" size="2" face="Comic Sans MS">De engineer welke verantwoordelijk was voor dit project, vertelde mij dat 3dfx erg bezorgd was over een goede voeding voor de Voodoo 5 6000. Deze kaart moest verschillende externe voedingen testen. Ze werden dynamisch getest zodat een echte Voodoo 5-6000, welke nog niet eens bestond(!), werd nagebootst.&nbsp;</font></p>
+
+<p align="left"><font color="#FFFFFF" size="2" face="Comic Sans MS">Het PCB wat hierboven afgebeeld wordt heeft een Voodoo 3 chipset met 8MB SGRAM en wordt voorzien van stroom door de &quot;mini Molex&quot; connector boven de VGA connector.</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v5_pb_molex.jpg" width="400" height="247"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Als je goed kijkt bij naar Comdex '99 Voodoo 5 6000 zie je een lege plek op het PCB (boven de VGA connector) voor een mini Molex zoals diegene op het Voodoo Volts dynamic test board.</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS">Een aantekening met betrekking tot revisies-</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_10.jpg" width="500" height="648"></font></p>
+
+<p><font size="2" face="Comic Sans MS">De meeste mensen noemen de PCB datum als revisie. De PCB datum is eigenlijk de datum wanneer het PCB is gemaakt, het is dus niet de revisie van de kaart. De datum is meestal zichtbaar in een wit blok in het volgende 4 cijfer formaat: week - jaar.
+&quot;3900&quot; verwijst dus naar de 39ste week van het jaar 2000. Dat is ruwweg 25 oktober 2000. 
+De revisie van de kaart zijn een serie koperen nummers gevolgd door een letter/nummer. Zoals te zien in de voorbeelden hierboven zie je de datum van het PCB in een wit blok en de revisie in het donkere blok.</font></p>
+
+<p><font size="2" face="Comic Sans MS">Hier zijn datums &amp; revisies welke ik ken, informatie komt van <a href="http://www.3dfx.cz/3dfx.htm" target="_blank">http://www.3dfx.cz/3dfx.htm</a></font></p>
+
+<div align="center">
+  <center>
+  <table border="1" width="80%">
+    <tr>
+      <td width="50%"><font color="#00FF00" size="2" face="Comic Sans MS">Revisie
+        een</font></td>
+      <td width="50%"><font color="#00FF00" size="2" face="Comic Sans MS">0700
+        A0, 1000 A1*,&nbsp; 1500 A*, 1500 A1, 1900 A*</font></td>
+    </tr>
+    <tr>
+      <td width="50%"><font color="#00FF00" size="2" face="Comic Sans MS">Revisie
+        twee</font></td>
+      <td width="50%"><font color="#00FF00" size="2" face="Comic Sans MS">2600
+        A*, 2600 A2, 2700*</font></td>
+    </tr>
+    <tr>
+      <td width="50%"><font color="#00FF00" size="2" face="Comic Sans MS">Revisie
+        drie</font></td>
+      <td width="50%"><font color="#00FF00" size="2" face="Comic Sans MS">3400
+        A*, 3400 A3, 3500 A*</font></td>
+    </tr>
+    <tr>
+      <td width="50%"><font color="#00FF00" size="2" face="Comic Sans MS">Revisie
+        vier</font></td>
+      <td width="50%"><font color="#00FF00" size="2" face="Comic Sans MS">3600
+        A1*, 3700 A, 3700 A1*, 3700 A3</font></td>
+    </tr>
+    <tr>
+      <td width="50%"><font color="#00FF00" size="2" face="Comic Sans MS">Revisie
+        vijf</font></td>
+      <td width="50%"><font color="#00FF00" size="2" face="Comic Sans MS">3900 A</font></td>
+    </tr>
+  </table>
+  </center>
+</div>
+<p align="center"><font face="Comic Sans MS" size="2">Revisies met &quot; <font color="#00FF00">*
+</font>&quot; zijn niet bevestigd.</font></p>
+
+<p><font size="2" face="Comic Sans MS">Ik weet niet wat de verschillen zijn tussen de 'kleine revisies'. Als iemand daar meer van weet ben ik méér dan gelukkig om deze informatie toe te voegen.</font></p>
+
+<p><font size="2" face="Comic Sans MS" color="#00FF00">Hank Semenec quotes-
+&quot;3700 (datum) een is teken dat door de PCB ontwikkelaar is toegevoegd. Het laatste revisie nummer is geëtst in koper op de achterkant van de kaart vlakbij de AGP connector. Het nummer is 210-0391-001-A. Dit is de kaart van de pré-production run in Mexico.&quot;</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS">Revisies- Hieronder worden de werkende versies van de Voodoo 5 6000 weergegeven.&nbsp;</font></p>
+<p><font size="2" face="Comic Sans MS">Veel informatie en foto's komen uit de FAQ van de inmiddels verdwenen V5-6000 support website welke onderhouden werd door Logical Madness. Ik ben het niet 100% eens met alle informatie en zal vermelden wanneer mijn eigen ervaringen met de V5-6000 anders waren.</font></p>
+
+<hr size="6">
+<p align="left"><font size="2" face="Comic Sans MS"> Intel Revisie 1 (Datum
+1000-1900) Series FAQ en data sheet.</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_4.jpg" width="595" height="215"></font></p>
+<p align="left">&nbsp;</p>
+<p align="left"><font size="2" face="Comic Sans MS">* x4 VSA-100 processoren standaard geklokt op 143MHz (sommige latere modellen liepen op 166MHz)<br>
+* 128MB 5.4ns SDR-SDRAM<br>
+* Intel bridge chip<br>
+* Oude 3dfx 'Voodoo Volts' (+12V) voeding</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">De eerste revisie van de Voodoo 5 6000 waren de eerste, werkende kaarten ooit gemaakt. Ze zijn goed te herkennen aan de grote 'Intel' bridge chip welke in de onder in de linkerhoek van de kaart zit. De meeste kaarten zijn niet 100% werkend of stabiel en werden dus enkel gebruikt als 'prototype display cards'  voor de media en foto's. Deze kaarten met een 'Alpha' PCB design hebben veel ontwerpfouten en compatibiliteit problemen. Er zijn verschillende updates van deze revisie. 
+Wegens gebrek aan concrete informatie zijn de details van de veranderingen van de kaarten niet besproken.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">Bekende problemen:</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Broken Analog SLI; De V5 6000 gebruikt analoge SLI. Hierbij onstaan problemen waardoor het beeld verkeerd uitgelijnd wordt. Komt bij elke 'Intel' V5-6000 voor.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Compatibiliteit problemen met moederbord chipsets. non-video POST beeps op verschillende 'non-Intel' moederborden. De kaart kon ook niet draaien op oudere Intel moederborden vanwege een bug.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Power supply / video kaart burnout problemen welke te maken hadden met de +12V lijn van de externe voeding.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* VSA-100 chip burnout of korte levensduur als de chips hoger geklokt waren dan 143MHz.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Vermeldingen dat de kaart onstabiel is op 143MHz of hoger. NOTE: Sommige 'Intel' Voodoo 5 6000's draaien wel goed op 166MHz terwijl de meeste (waarschijnlijk oudere modellen) alleen op 143MHz en lager werken. Het verschilt eigenlijk per kaart.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* De niet veel voorkomende, oude 3dfx voeding is nodig om de kaart te laten werken. (Interne stroomvoorziening alleen mogelijk met veranderingen aan de hardware.)</font></p>
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">NOTE- Niet alle kaarten hebben de 'flap' zoals op de foto. Vaak werd deze 'flap' verwijderd nadat de kaart af was.</font></p>
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">NOTE- De Intel versie van de V5-6000 heeft unieke VSA-100 drivers nodig omdat de Intel bridge chip geen 'pixel clock generator' heeft.</font></p>
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">TRIVIA- Er is maar één batch Intel kaarten gemaakt, voornamelijk bedoelt als showmodel. Geschat zijn 100+ kaarten.</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Hank Semenec
+quotes- &quot;De Intel revisies werken niet op oude Intel moederborden vanwege een bug- De Intel AGP poort voert een configuratie cyclus op zichzelf uit voor 'DEV 0'. Beide apparaten willen de configuratie cyclus tegelijk uitvoeren en lopen dus vast. De HiNT chips kennen dit probleem niet, en inderdaad, er werd mij verteld de HiNT chip gebruikt werd om dit probleem te voorkomen.&quot;</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS"> Revisie 2 (Datums 2600-2700) Series FAQ en data sheet</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_5.jpg" width="595" height="209"></font></p>
+<p align="left">&nbsp;</p>
+<p align="left"><font size="2" face="Comic Sans MS">* x4 VSA-100 processoren standaard geklokt op 183MHz<br>
+* 128MB 5.5ns SDR-SDRAM<br>
+* HiNT SLI bridge chip<br>
+* Oude 3dfx 'Voodoo Volts' (+12V) voeding<br>
+* Mogelijkheid om interne stroomvoorziening te gebruiken. (+12V en 'Ground')</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">De tweede revisie van de Voodoo 5 6000's waren eerste kaarten die onder handen genomen werden. De problemen die bij de eerste revisie gevonden waren zijn verholpen. Een groot verschil is dat de Intel chip vervangen is met een HiNT chip. Hiermee werden grote compatibiliteit problemen met bepaalde moederborden verholpen. Een tweede belangrijke verandering is dat deze kaart ook met een interne voeding gebruikt kan worden zodat je geen oude, externe 3dfx voeding nodig hebt. Er zijn veel positieve reacties over deze kaart. Sommige kaarten werken 100% stabiel op 183MHz met de interne stroomvoorziening. Verschillende problemen welke in revisie 3 en 4 voorkomen lijken in revisie 2 niet voor te komen. Als je een goede kaart hebt, gefeliciteerd. Bedenk ook dat deze kaarten sneller SDR-SDRAM hebben dan de latere modellen. De kans dat de 183MHz gehaald wordt is dus groter.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">Bekende problemen:</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Compatibiliteit problemen met verschillende chipsets op moederborden. Non-video POST beeps op verschillende oude Intel en SiS moederborden. Een moederbord met een VIA chipset is aan te raden voor goede werking.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Vastlopers wanneer FSAA ingeschakeld wordt. Problemen met voltage regulatoren welke pas in de laatste revisie verholpen zijn. Momenteel is er geen 'workaround' of oplossing voor dit probleem.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Power supply / video card burnout problemen wanneer er non-3dfx voedingen gebruikt worden. Het gebruik van de interne stroomvoorziening is aan te raden.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">* Korte levensduur van de VSA-100 chip als deze hoger geklokt wordt dan 183MHz.</font></p>
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">NOTE- Ik heb geen problemen ondervonden met deze kaart in combinatie met een Intel BX moederbord.</font></p>
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Trivia- Hoeveel kaarten er gemaakt zijn is onbekend. Er zijn aardig wat kaarten bekend.</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS"> Revisie 3 (Datum 3400-3500) Series FAQ en data sheet</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_6.jpg" width="595" height="214"></font></p>
+<p>&nbsp;</p>
+<p><font size="2" face="Comic Sans MS">* x4 VSA-100 processoren standaard op 183MHz of 166MHz (Varieert per RAM en BIOS)<br>
+* 128MB 5.4ns of 6.0ns SDR-SDRAM<br>
+* HiNT SLI bridge chip<br>
+* Nieuwe soort 'Voodoo Volts' (+12V) (Ground) voeding.<br>
+* Mogelijkheid om interne stroomvoorziening te gebruiken. (+12V en 'Ground')</font></p>
+<p><font size="2" face="Comic Sans MS">De derde revisie van de Voodoo 5 6000 kaarten hebben de meeste veranderingen ondergaan t.o.v. de andere kaarten. Er zijn veel meer van deze kaarten gemaakt dan van de vorige modellen. Veel cosmetische veranderingen en verbeteringen zien we pas terug bij deze revisie. Werking en stabiliteit is verschillend van kaart tot kaart. (De latere revisies werken beter.) Er zijn kaarten die 100% werken en kaarten die helemaal niet werken. De niet werkende kaarten hebben niet allemaal hetzelfde probleem, het varieert dus waarom een kaart niet werkt.</font></p>
+<p><font size="2" face="Comic Sans MS">Bekende problemen:</font></p>
+<p><font size="2" face="Comic Sans MS">* Compatibiliteit problemen met verschillende chipsets op moederborden. Non-video POST beeps op verschillende oude Intel en SiS moederborden. Een moederbord met een VIA chipset is aan te raden voor goede werking.</font></p>
+<p><font size="2" face="Comic Sans MS">* Vastlopers wanneer FSAA ingeschakeld wordt. Problemen met voltage regulatoren welke pas in de laatste revisie verholpen is. Momenteel is er geen 'workaround' of oplossing voor dit probleem.</font></p>
+<p><font size="2" face="Comic Sans MS">* Power supply / video card burnout problemen wanneer er non-3dfx voedingen gebruikt worden.</font></p>
+<p><font size="2" face="Comic Sans MS">* Korte levensduur van de VSA-100 chip als deze hoger geklokt wordt dan 183MHz.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">NOTE- Niet alle kaarten hebben de 'flap' zoals op de foto. Vaak werd deze 'flap' verwijderd nadat de kaart af was.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">NOTE- Ik heb geen problemen ondervonden met deze kaart in combinatie met een Intel BX moederbord.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">Trivia- Het is bekend dat er een paar honderd van de kaarten gemaakt zijn. Echter hebben veel kaarten problemen.</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS">Revisie 4 (Datum 3600-3700) Series FAQ en data sheet</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v6k_ruler.jpg" width="596" height="290"></font></p>
+<p align="left">&nbsp;</p>
+<p><font size="2" face="Comic Sans MS">* x4 VSA-100 processoren standaard geklokt op 166MHz<br>
+* 128MB 6ns SDR-SDRAM<br>
+* HiNT SLI bridge chip<br>
+* Nieuwe 'Voodoo Volts' (+12V) (Ground) voeding<br>
+* Mogelijkheid om interne stroomvoorziening te gebruiken. (+12V en 'Ground')</font></p>
+<p><font size="2" face="Comic Sans MS">Er zijn een paar honderd van deze kaarten gemaakt. Echter hebben veel kaarten geen dag licht gezien omdat deze kaarten verkocht werden aan 'third party' bedrijven. De kaarten waren dus bijna niet beschikbaar voor het 'gewone' publiek. De meeste, zo niet alle, stabiliteit problemen zijn verholpen in deze revisie. Als je een werkend model van deze serie hebt : 'CONSIDER YOURSELF LUCKY!'</font></p>
+<p><font size="2" face="Comic Sans MS">Bekende problemen:</font></p>
+<p><font size="2" face="Comic Sans MS">* Mogelijk compatibiliteit problemen met chipsets. Een moederbord met een VIA chipset is aan te raden.</font></p>
+<p><font size="2" face="Comic Sans MS">* Vastlopers wanneer FSAA ingeschakeld wordt. Problemen met voltage regulatoren welke pas in de laatste revisie verholpen is. Dit probleem kan worden verholpen met een 'PCI Rework'. Zie 'PCI Rework hieronder'</font></p>
+<p><font size="2" face="Comic Sans MS">* Power supply / video card burnout problemen wanneer er non-3dfx voedingen gebruikt worden.</font></p>
+<p><font size="2" face="Comic Sans MS">* Korte levensduur van de VSA-100 chip als deze hoger geklokt wordt dan 166MHz.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">NOTE #1- Ik heb geen problemen ondervonden met deze kaart in combinatie met een Intel BX moederbord.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">NOTE #2- Ik ben het oneens met de "korte levens duur van de chips als deze hoger geklokt is dan 166MHz". Het design van deze kaart is gemaakt om op 183MHz te draaien. De reden waren deze kaarten op 166MHz draaien is omdat er gedacht werkt dat de hoge snelheden problemen gaf bij het gebruik van FSAA. Uiteindelijk bleek de hoge snelheid niet het probleem te zijn. De oudere kaarten hebben snel geheugen en geven dus aan dat de kaarten op 183MHz moesten draaien. Inmiddels was de productie van de VSA-100 chips ook al zo ver ontwikkeld dat 'burn-outs' praktisch niet meer voorkwamen.</font></p>
+<p><font color="#00FF00" size="2" face="Comic Sans MS">Trivia- Het is bekend dat er een paar honderd van de kaarten gemaakt zijn. Overigens zijn deze kaarten de beste van alle revisies.</font></p>
+
+<p><font size="2" face="Comic Sans MS" color="#00FF00">Hank Semenec
+quotes-&quot;De 3700 kaart bevat A3 revisie silicon welke een aantal problemen heeft verholpen. Het geheugen is -6 Hyundai. De voltage regulator is gerepareerd en de ruis in de stroomvoorziening naar de 'display PLL' is in orde gemaakt.&quot;</font></p>
+
+<hr size="6">
+<p><font size="2" face="Comic Sans MS">Revisie 5 (Datum 3900)</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v6k_3900.jpg" width="600" height="342"></font></p>
+<p align="left">&nbsp;</p>
+<p align="left"><font size="2" face="Comic Sans MS">* x4 VSA-100 processoren standaard geklokt op 166MHz<br>
+* 128MB 6ns SDR-SDRAM<br>
+* HiNT SLI bridge chip<br>
+* Nieuwe 'Voodoo Volts' (+12V) (Ground) voeding<br>
+* Mogelijkheid om interne stroomvoorziening te gebruiken. (+12V en 'Ground')</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">Er is maar weinig bekend over de &quot;3900&quot; kaarten en waarom deze kaarten gemaakt zijn. De kaart die hierboven afgebeeld wordt is één van de twee kaarten die bekend zijn. De engineer die deze kaart tot beschikking stelde vertelde dat er een  &quot;kleine run&quot; was op 25 oktober 2000. De 'engineering tags' laten zien dat het de eerste prototype van de 3900 series is en dat de kaart een PCB met 12 lagen heeft.&nbsp;</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">Als een leek op elektronica gebied ken ik één reden om het PCB dikker te maken : Het verminderen van elektrische signaal storing. Het dikkere PCB was misschien een probeersel om de onstabiliteit met 2x/4x/8x FSAA modes op te lossen.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Trivia- Een voormalig werknemer van 3dfx verteld dat er meestal 10 kaarten gemaakt worden tijdens één batch engineering samples. In ieder geval nooit meer dan 20 kaarten. Het kan dus zijn dat er 10 of 20 kaarten van deze revisie zijn gemaakt op 25 oktober 2000. Hoeveel er nog van zijn is vooralsnog onbekend.</font></p>
+
+<p align="left"><font color="#00FF00" face="Comic Sans MS" size="2">Dit is de laatste bekende revisie van de V5-6000. 45 dagen later heeft 3dfx de deuren gesloten.</font></p>
+
+<hr size="6">
+<p align="left"><font size="2" face="Comic Sans MS">Internal PCI bus rework</font></p>
+
+<p align="center"><a href="trivia/trivia_v6k_12.jpg" target="_blank"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_13.jpg" alt="Klik voor de uitvergroting in een nieuw scherm" width="400" height="153"></font></a></p>
+
+<p align="center"><font size="2" face="Comic Sans MS">(Klik voor de uitvergroting. (Komt in een nieuw scherm))</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Achtergrond informatie- De V5-6000 heeft fundamentele problemen in het design; Toen het PCB was gemaakt liepen de interne routes voor de PCI bus tegen de 2,9V 'voltage plane' aan (Welke nodig is om de VSA-100 chips te voorzien van stroom). De PCI bus wijst naar een intern netwerk dat de VSA-100 chips en de HiNT chip met elkaar verbindt. De data gaat heen en weer terug. De PCI traces hebben geen betrouwbaar 'terug' signaal. Het is vergelijkbaar met het verzenden van een signaal op een enkele kabel zonder 'aarde'. Het meest bekende probleem was instabiliteit wanneer FSAA gebruikt werdt. De ruis op de bus zorgde voor crashes en vastlopers. De eerste poging om dit te verhelpen was het verlagen van de klokfrequentie, van 183MHz naar 166MHz. Helaas hielp dat niet en het probleem bleef.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">De &quot;PCI rework&quot;
+zoals ex-3dfx engineer Hank Semenec het noemt, maakt de V5-6000 stabiel zodat de kaart met alle FSAA instellingen kan werken. De rework geldt voor PCB versies 210-0391-001-A en 210-0391-001-A3. Misschien werkt het ook op andere revisies maar dat is niet getest. De 'fix' is niet geschikt voor productie kaarten omdat het een 'circuit' uitschakelt die het snel produceren van de VSA-100 kaarten belemmerd. Het veranderd de 'PCI clock alignment' (PCI klok uitlijning) zodat de HiNT bridge chip meer tijd heeft om de 'control' en 'data' signalen te besturen.&nbsp;</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Hetgeen wat veranderd wordt is het volgende :Het toevoegen van 4.7k weerstanden op de plekken R540, R589, R717, R714 en het veranderen van de 22ohm weerstanden naar 0 ohm weerstanden op de volgende plekken – R734,
+R743, R735, R745. Hank verteld dat het 60 uur over een periode van 3 maanden heeft geduurd om deze 'fix' te bedenken. De 'fix' werkte óf niet óf wel. Volgens Hank kan een extra 'shift' in de PCI klok welke zo klein is als 1 nanoseconde er al voor zorgen dat de kaart niet meer werkt.</font></p>
+
+<p align="center"><a href="trivia/trivia_v6k_21.jpg" target="_blank"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_20.jpg" alt="Klik voor de uitvergroting in een nieuw scherm" width="400" height="265"></font></a></p>
+
+<p align="center"><font size="2" face="Comic Sans MS">(Klik voor de uitvergroting. (Komt in een nieuw scherm))</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">De PCI rework werkt niet altijd en wordt er dus een tweede laag toegevoegd. De 'clock line to chip 1' moet worden ingekort. Zodoende wordt er soms een extra kabeltje toegevoegd op de achterkant van sommige kaarten.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Hank Semenec
+quotes- &quot;3dfx dacht dat de chips niet stabiel waren op 183MHz en dus dachten ze dat het beter was om de chips op 166MHz te laten lopen. Vandaar dat rev. A ook -6ns geheugen heeft. Achteraf bleek dat het probleem niet te zijn, het probleem zat 'm in de tweede PCI bus. Het verlagen van de klokfrequentie hielp dus niet.&quot;</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Hank Semenec
+technical quotes- Deze rework veranderd de uitlijning van de tweede PCI clock en veranderd de timing zodat de marge tussen de timings verbeterd wordt. Kaarten welke binnen 30 seconden á 2 minuten crashten konden nu 'night runs' (de hele nacht stressen) draaien met Quake 3 en (RWB2.3.2) de GVT demo op 4xFSAA en 8xFSAA zonder problemen.</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Hank Semenec
+technical quotes- &quot;De 'high speed current return path' loopt direct onder elke 'trace'. De 'reference' plane moet GROUND zijn met IO voltage. (3,3V)</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Hank Semenec
+technical quotes- (Met betrekking tot de mogelijkheid van de PCI rework op andere revisies) Ik moet de plekken van de weerstanden controleren. Ze staan wel op dezelfde plek maar met verschillende 'reference designators'</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#FFFFFF">De 3700-A met de &quot;PCI
+rework&quot; is een kaart die goed presteert en lekker stabiel is. Jammer genoeg is het probleem niet eerder gevonden.&nbsp; De twee 3700 kaarten die ik heb met een PCI Rework zijn super stabiel op 166-183MHz. Ook met elke FSAA instelling, resolutie en kleurendiepte.&nbsp;</font></p>
+
+<hr size="6">
+<p align="left"><font size="2" face="Comic Sans MS">Internal Power Guide &amp;
+power supplies</font></p>
+
+<p align="left">&nbsp;</p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_23.jpg" width="590" height="322"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Een groot obstakel om de V5-6000 te draaien is het ontbreken van de Voodoo Volts. Gelukkig heeft iemand bij 3dfx overwogen om de kaarten van een interne stroomvoorziening te voorzien. Alle tweede en hogere revisies hebben de mogelijkheid om te werken met de interne stroomvoorziening. Als je een oude 'Intel' revisie hebt is er geen plek voor de interne stroomvoorziening. De kans dat de kaart überhaupt niet werkt is sowieso al groot.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">De opdracht is simpel : Je hoeft alleen te zorgen voor de goede 12V+ en 'ground' connecties en je bent klaar om een hele lading pixels te laten verwerken ;-).</font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_14.jpg" width="590" height="203"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Er zijn twee manieren om dit te doen; je kunt de interne stroomvoorziening direct op het PCB solderen of je gebruikt een soort 'terminal' voor een mooiere en robuustere connectie. Ik heb liever de 'terminals' omdat deze meer contact punten hebben en er beter uitzien. Als je overweg kunt met een soldeerbout is het aanbrengen van deze 'terminals' niet zo moeilijk. Je moet een molex connector hebben en de zwarte kabels (ground) op de 'GND' pin maken en de gele kabels (+12V) op de +12V pin maken. Het is verstandig om twee kabels voor beide pinnen te maken zodat je zeker weet dat de verbinding goed is. Let wel op dat je een goede kabel neemt welke dik genoeg is om de stroom goed over te brengen.&nbsp;</font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_25.jpg" width="500" height="252"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Hank Semenec legt uit dat zijn kabels van een "molex naar +12V power" verloopkabel (P4 kabeltje) komen. Intel Pentium 4 moederborden hebben een extra 12V+ lijn nodig. Deze verloopkabel is voor de voedingen welke geen +12V power kabel hebben. <a href="http://www.google.com/search?hl=en&q=P4%2C+molex%2C+adapter+cable" target="_blank">Google
+</a> leert ons dat deze kabels nog te koop zijn. Verwijder de 4 pins plug en soldeer de contactpunten op het PCB of gebruik 'eyelets' en je kunt de kaart gebruiken.</font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_24.gif" width="341" height="290"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">'Terminals' kun je krijgen van Keystone Electronics Corp. De directe link naar de producent is <a href="http://www.keyelco.com/products/specs/spec68.asp" target="_blank">hier,</a>
+part number 8191. 'Eyelets' voor de kabels kun je krijgen van Radio Shack of vrijwel elke andere vergelijkbare winkel. Als je de 'eyelets' gebruikt moet je de connectoren iets dichter bij elkaar buigen zodat het goed past op het PCB.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">A note on
+required power supplies</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Er zijn veel geruchten en speculaties over de benodigde voeding voor een Voodoo 5 6000. (Zowel mét als zonder Voodoo Volts). We bekijken hier de feiten en scheiden ze van de fictieve wereld ;-)</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">1) Wat is het volgens specificaties het maximale vermogen wat een AGP2x slot kan leveren ? 25 watt.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">2) Wat is het maximale vermogen dat de latere Voodoo Volts kan leveren ? 55 watt.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">55 + 25 watt = 80 watt of
+6.67 ampère @ 12 volt.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Bedenk dat geen enkele engineer de onderdelen op 100% of hoger laat draaien. Typisch is 80 á 85%. Als je 15 á 20% van 80 watt neemt kom je uit op 64 á 68 watt. Dit komt aardig overeen met de test van een andere site welke 48 watt heeft gemeten door de molex. (Van een 3700 A). Interviews met medewerkers van 3dfx lieten ons weten dat 60W het maximum was.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">En, wat betekent al dat technische gedoe eigenlijk ?&nbsp;</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">De nieuwe (latere) Voodoo Volts kan 4,6 ampère leveren op 12V (55Watt). Het enige wat je nodig hebt is dezelfde waardes op een molex van een gewone voeding. Als we kijken naar de specificaties van een Enhance Invasion 460W, zien we dat deze voeding 14 ampère kan leveren op de 12V lijn. Dat is veel meer dan de Voodoo 5 6000 nodig heeft. De nVidia GeForce 7800 GTX al een 385W voeding nodig dus het vermogen wat de Voodoo 5 6000 trekt valt nog wel mee. Mijn advies is om te kijken of jouw voeding genoeg ampère heeft op de 12V lijn. Als die meer dan 5 ampère is hoef je, je geen zorgen te maken.&nbsp;</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Mijn ervaring met een aantal 3700-A's is dat ze prima draaien met een 210W voeding in combinatie met een Pentium 800. Uiteraard is dit een minimaal systeem met maar 2 harde schijven, een geluidskaart en een netwerk kaart. Toch laat het zien dat een zware 400W+ voeding niet zozeer nodig zijn om een V5 6000 te draaien. Zelfs niet voor de snelste CPU die voor de V5-6000 beschikbaar is. (AMD Athlon XP 3000+ 'Barton' max. 74W)</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Je kunt een kaart wel goed verzekeren, echter is kapot gewoon kapot. Wees dus voorzichtig en controleer alles goed.</font></p>
+
+<hr size="6">
+<p align="left"><font size="2" face="Comic Sans MS">Moederborden</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Deze lijst is alleen voor de non-Intel revisies van de V5-6000. Als je een Intel revisie hebt, wees blij dat je er überhaupt al een hebt!</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">De meeste Intel Pentium II en Pentium !!! chipsets zijn net zo veilig als de VIA KT266 en de KT333 chipsets. Zie de aantekeningen hieronder over het controleren van elk moederbord voordat je 'm daadwerkelijk gebruikt. Ik probeer een database de maken van moederborden zodat je niet hoeft te gokken welke goed is ja of nee.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Dit zijn de moederborden welke ik zelf getest heb met een 3700-A:</font></p>
+
+<div align="center">
+  <center>
+  <table border="1" width="80%">
+    <tr>
+      <td width="20%" align="center"><font size="2" face="Comic Sans MS">Naam</font></td>
+      <td width="20%" align="center"><font size="2" face="Comic Sans MS">Chipset</font></td>
+      <td width="34%" align="center"><font size="2" face="Comic Sans MS">Opmerkingen</font></td>
+    </tr>
+    <tr>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">Abit
+        BX6, BH6</font></td>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">Intel
+        BX</font></td>
+      <td width="34%"><font color="#00FF00" size="2" face="Comic Sans MS">Alleen 3.3V, 
+	  1000 MHz+ ondersteuning, Win98SE &amp; 3dfx reference drivers.</font></td>
+    </tr>
+    <tr>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">Intel
+        Seattle BX2</font></td>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">Intel
+        BX</font></td>
+      <td width="34%"><font color="#00FF00" size="2" face="Comic Sans MS">Alleen 3.3V,
+        550 MHz CPU max, Win98SE &amp; 3dfx reference drivers</font></td>
+    </tr>
+    <tr>
+      <td width="20%"><font color="#FF0000" size="2" face="Comic Sans MS">MSI-KT3
+        Ultra2 R</font></td>
+      <td width="20%"><font color="#FF0000" size="2" face="Comic Sans MS">VIA
+        KT-333</font></td>
+      <td width="34%"><font color="#FF0000" size="2" face="Comic Sans MS">MIJN BORD ONDERSTEUNDE GEEN 3,3V!
+	  </font></td>
+    </tr>
+    <tr>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">Epox
+        8K3A+</font></td>
+      <td width="20%"><font color="#00FF00" size="2" face="Comic Sans MS">&nbsp;VIA
+        KT-333/VT8233A</font></td>
+      <td width="34%"><font color="#00FF00" size="2" face="Comic Sans MS">Barton
+        3000+ support, laat het AGP voltage zien tijdens de POST! Snel en stabiel met erg goede hardware monitoring.
+		Win98SE &amp; 3dfx reference
+        drivers.</font></td>
+    </tr>
+  </table>
+  </center>
+</div>
+<p align="center"><font color="#00FF00" size="2" face="Comic Sans MS">BELANGRIJK DETAIL MET BETREKKING TOT CHIPSETS!&nbsp;</font></p>
+
+<p align="left"><font color="#00FF00" size="2" face="Comic Sans MS">Als een moederbord een chipset heeft dat 3,3V AGP voltage ondersteunt betekent dat niet meteen dat het moederbord zelf de 3,3V kaarten ondersteunt! Ik heb verschillende moederborden met een VIA KT333 chipset gezien die geen 3,3V AGP kaarten ondersteunen. Het is belangrijk dat je de specificaties goed controleert. Vergelijk desnoods met andere V5-6000 gebruikers. Als je toch een 5000/5500/6000 in een moederbord gebruikt welke de kaarten niet ondersteunt loop je een groot risico dat je zowel de videokaart als het moederbord door laat branden.&nbsp;</font></p>
+
+<p align="left"><font color="#FFFFFF" size="2" face="Comic Sans MS">Hier is een lijst van moederborden die ingezonden zijn door de lezers. Ik heb niet alle moederborden zelf getest dus weet ik niet zeker of alles klopt. Controleer dus dubbel voordat je het moederbord daadwerkelijk gebruikt!&nbsp;</font></p>
+
+<center>
+<table border="1" width="80%" height="547">
+  <tr>
+    <td width="20%" align="center" height="18"><font size="2" face="Comic Sans MS">Naam</font></td>
+    <td width="20%" align="center" height="18"><font size="2" face="Comic Sans MS">Chipset</font></td>
+    <td width="34%" align="center" height="18"><font size="2" face="Comic Sans MS">Opmerkingen</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ABIT BE6-II
+      REV 2.0</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel BX</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">Celeron 1GHz
+      Coppermine &amp; 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ABIT
+      KT7A&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT133a</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">ABIT SA7</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">SiS
+      645DX</font></td>
+    <td width="34%" height="19"><font color="#FFFF00" size="2" face="Comic Sans MS">Schijnt goed te werken met 1 2600, echter vastlopers met 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ABIT
+      KD7E&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">Albatron
+      KX400+ Pro</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333 </font></td>
+    <td width="34%" height="19"><font face="Comic Sans MS" size="2">BIOS R106b,
+      V6K 3500-A3</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ASUS
+      P2L97&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel LX</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">P2/Celeron</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ASUS
+      P2B&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel BX</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">P2/P3/Celeron</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ASUS P3C-E&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel i820</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">Pentium 3
+      system, rambus</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">ASUS
+      P3B-F&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">Intel BX</font></td>
+    <td width="34%" height="19"><font color="#FFFF00" size="2" face="Comic Sans MS">Schijnt goed te werken met 1 2600, echter geen werking met meerdere 3700's. 1 gebruiker vermeldde dat de V6K &amp; moederbord werkte met bios 1.006 maar niet met 1.008</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Chaintech
+      CT-7VJL</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">EPOX
+      8K7A+&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">AMD 761</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">EPOX 8K5A2</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">EPOX 8K5A2+</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">Werkt met AMD Athlon XP 3000+ 'Barton' &amp; 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">EPOX 3VCA2+</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT133a</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">ECS
+      K7S5A&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">SIS 735S</font></td>
+    <td width="34%" height="19"><font face="Comic Sans MS" size="2">AMD Duron/T-bird
+      200/266 bus &amp; V6K &quot;3700&quot;</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">ECS K7VTA3</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2" color="#FFFF00">VIA
+      KT266-KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS" color="#FFFF00">Opgelet-
+      Dit moederbord kent verschillende revisies met verschillende chipsets. Het is dus niet exact bekend welk moederbord met welke kaart werkt. Revisie 1.x schijnt te werken met een 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">GIGABYTE
+      7VTXE&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT266</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">GIGABYTE
+      7VRX(P)&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">GIGABYTE
+      GA-7DX&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">AMD 761</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">INTEL
+      D815EEA2&nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel 815E</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">Intel P3</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel OR840</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Intel 840</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">Pentium 3</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">IWILL
+      KK266+&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT266</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">JETWAY VB266</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">VIA KT266</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">MSI
+      KT3-UltraARU</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">KT333</font></td>
+    <td width="34%" height="19"><font face="Comic Sans MS" size="2">AMD systeem.
+      V6K &quot;3700&quot;&nbsp;</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">MSI 7MS6561</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">SIS 745DX</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">SOYO DRAGON&nbsp;
+      ULTRA&nbsp;</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">Shuttle
+      AK-35 GT2</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">VIA KT333</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">TYAN DUAL XP
+      S2466N TIGER MPX&nbsp; &nbsp;</font></td>
+    <td width="20%" height="19"><font size="2" face="Comic Sans MS">AMD 760 MPX</font></td>
+    <td width="34%" height="19"><font size="2" face="Comic Sans MS">AMD systeem
+      dual CPU</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">QDI Kudoz 7</font></td>
+    <td width="20%" height="19"><font face="Comic Sans MS" size="2">KT333</font></td>
+    <td width="34%" height="19"><font face="Comic Sans MS" size="2">AMD systeem,
+      V6K &quot;3700&quot;</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"></td>
+    <td width="20%" height="19"></td>
+    <td width="34%" height="19"></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Alle
+      P4 Moederborden&nbsp;</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Alle chipsets</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Geen
+      3.3 Volt AGP support</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">ASUS
+      TUV4X&nbsp;</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">VIA
+      VT82C694T</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Incompatibel</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">ASUS
+      CUBX-L&nbsp;</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Intel
+      BX</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Incompatibel</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">DFI
+      SIS 645DX:&nbsp;</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">SIS
+      645DX</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Vastlopers
+      met 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="1"><font color="#FF0000" size="2" face="Comic Sans MS">Intel
+      using Intel 815EP</font></td>
+    <td width="20%" height="1"><font color="#FF0000" size="2" face="Comic Sans MS">Alle chipsets</font></td>
+    <td width="34%" height="1"><font color="#FF0000" size="2" face="Comic Sans MS">Incompatibel</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Intel
+      GX Dual PIII 450MHz</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Intel
+      GX</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Geen
+      VGA tijdens het booten met een 3700</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">MSI
+      MAX REV.2</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">SIS
+      645DX:</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Vastlopers
+      met 3700&nbsp;</font></td>
+  </tr>
+  <tr>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">QDI
+      ADVANCE 10B</font></td>
+    <td width="20%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">VIA
+      VT82C694X Apollo PRO133A</font></td>
+    <td width="34%" height="19"><font color="#FF0000" size="2" face="Comic Sans MS">Vastlopers
+      met 3700</font></td>
+  </tr>
+</table>
+</center><p align="left"><font size="2" face="Comic Sans MS">Houd er rekening mee dat de éne revisie wel goed werkt terwijl de andere revisie niet werkt. Compatibiliteit verschilt dus.</font></p>
+
+<p align="left"><font color="#FF0000" face="Comic Sans MS" size="2">Let op dat je de AGP/PCI bus NIET moet opvoeren. Je hebt dan een grote kans dat de HiNT chip doorbrandt met als gevolg een kapotte V5-6000!!. De HiNT chip is ontworpen voor 66MHz en die 66MHz moet je niet overschrijden.&nbsp;</font></p>
+
+<hr size="6">
+<p align="left"><font face="Comic Sans MS" size="2">AGP2PCI Adapter</font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_15.jpg" width="500" height="338"></font></p>
+
+<p align="left"><font face="Comic Sans MS" size="2">Ik weet niet waarom deze adapter zo aantrekkelijk is maar omdat een aantal V5-6000 gebruikers de adapter gebruiker vermeld ik 'm ook op deze site.&nbsp; In theorie staat de adapter toe om de V5-6000 in elk moederbord te draaien met een PCI bus. Je loopt dan wel tegen het limiet aan van de PCI bus die maar 33MHz heeft.&nbsp; Tenzij je de PCI bus opvoert (en de videokaart ondergeklokt om de HiNT chip heel te houden) of tenzij je een moederbord met een PCI-X slot hebt welke op 66MHz draait.&nbsp;</font></p>
+
+<p align="left"><font face="Comic Sans MS" size="2">Ik probeer meer informatie over deze adapter te krijgen. Het onderdeel is alleen beschikbaar via verkopers in Japan.</font></p>
+
+<p align="left"><font color="#00FF00" face="Comic Sans MS" size="2">Note- De V5-6000 werkt goed onder Windows 98/ME met deze adapter als je de 3dfx reference drivers gebruikt. Onder Windows 2000/XP werkt het met de huidige drivers niet goed.&nbsp; Onder 2000/XP zal de V5-6000 alleen op single-chip modus werken. Er is mij verteld dat hier nog naar gekeken wordt.</font></p>
+
+<p align="left"><font face="Comic Sans MS" color="#00FF00" size="2">Note- Één gebruiker heeft verteld dat hij de adapter heeft gebruikt op een Abit NF7-S Revisie 2 (nVidia nForce 2 chipset &amp; Athlon XP) en een MSI K8T NEO Revisie 1 (VIA
+KT-800 &amp; Athlon 64)) zonder problemen.</font></p>
+
+<hr size="6">
+<p align="left"><font face="Comic Sans MS" size="2">In het BIOS dien je het volgende uit te schakelen-&nbsp;</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">Video BIOS shadow of cache</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">VGA palette snoop of DAC
+snoop</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">Hidden refresh</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">Byte Merge</font></p>
+<p align="left"><font size="2" face="Comic Sans MS"> spread spectrum clocking</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">Als je in het BIOS bent, kijk meteen even of je hardware monitoring hebt en het AGP voltage 3,3V is.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS" color="#00FF00">Hank Semenec
+quotes- &quot;In de toekomst moet je ook zorgen dat 'spread spectrum clocking' uitgeschakeld is. De PCI PLLs in de VSA-100 hebben veel ruis en 'spread spectrum' helpt daar niet tegen.&quot;</font></p>
+
+<hr size="6">
+<p align="left"><font face="Comic Sans MS" size="2">Drivers</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">Ik had met Windows 95/98 geen problemen met de laatste 3dfx reference drivers. Deze drivers kunnen ook draaien met Windows ME. Echter heb ik geen idee of de kaart er goed onder presteert.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">Als je de kaart onder Windows 2000 of XP wilt draaien moet je een aantal 'third party' drivers gebruiken welke te vinden zijn op <a href="http://www.3dfxzone.it/index.php" target="_blank">www.3dfxzone.it</a>&nbsp;</font></p>
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_6000_properties.jpg" width="436" height="468"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">De 3dfx VSA-100 reference drivers voor Windows 95/98 zullen de kaart herkennen als Voodoo5 6000 PCI. Dit is normaal en behoeft geen extra aandacht. Sommige 'third party' drivers hebben dit verholpen, echter is het simpelweg een cosmetische verbetering. (d.w.z., de naam Voodoo 5 6000 PCI is simpelweg veranderd naar Voodoo5 6000 AGP)</font></p>
+
+<hr size="6">
+<p align="left"><font face="Comic Sans MS" size="2">Geplofte/doorgebrande diodes</font></p>
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_26.jpg" width="349" height="284"></font></p>
+<p align="center"><font face="Comic Sans MS" size="2">Bij sommige V5 6000's is het bekend dat de diodes die hierboven worden afgebeeld beschadigd zijn.</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">Volgens Hank Semenec dienen de diodes ervoor om 'slechte stroom' op te vangen. Het houdt de FETs open naar de GND van de core plane. De diodes zijn verbonden met 3,3V en een 'core plane'. Als je kortsluiting krijgt branden alleen de FETs en de diodes door.</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">De diodes brandden door wegens een kapotte voltage regulator die niet op start. Als de diodes zijn opgeblazen moet je de SAMTECH power regulator samen met de 8 transistors vervangen voor dat je de kapotte diodes vervangt.</font></p>
+<p align="left"><font face="Comic Sans MS" size="2">Omgekeerde polariteit zorgt ervoor dat de regulatoren opgeblazen worden. Ik probeer momenteel nog meer redenen te vinden waarom de regulatoren kapot kunnen gaan.</font></p>
+
+<hr size="6">
+<p align="left"><font size="2" face="Comic Sans MS">V6K Trivia (Van Hank
+Semenec, ex-3dfx troubleshooters en 'lab rat')</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">1) Daytona gerelateerd - 3dfx had
+plannen om de V5-6000 te voorzien van Daytona chips. De Daytona chip was gemaakt met een kleiner procédé zodat er minder stroom verbruikt werd. Met als gevolg dat er minder koeling nodig was. De Daytona chips kunnen ook prima op 250MHz of meer draaien.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">2) Color banding in 32bit
+kleuren modes- Het 'color banding' probleem is bekend. Het probleem is dat de V5 6000 een analoge SLI gebruikt. Het is dus nodig om het laatste RGB signaal te delen door 2 tijdens het gebruik van 4xFSAA. Als dat niet gebeurde zou het RGB signaal 1,4V zijn. Dat is het dubbele van wat toegestaan is, nl. 0,7V.&nbsp; Delen door 2 in binary is één stap naar rechts. Het 8bits nummer wordt dus 7bits. b'11111111 wordt b'0111 1111. Als je de traditionele 8 bit Gamma tabel in zou laden krijg je al problemen. De gamma tabel moet berekent worden voor 7 bits en de 8bit MSB moet genegeerd worden. Volgens mij is het probleem al opgelost in Amigamerlin driver 3.0</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">3) Nog een probleem dat bekend is, is ruis op de DAC output van chip 4. Er bestaat een 'work around' voor. Je kunt ruis zien op de snelste instelling als alle chips op RGB draaien.</font></p>
+<p align="left"><font size="2" face="Comic Sans MS">4) Flash de kaarten niet als ze goed werken. 3dfx heeft veel verschillende geheugen producenten gehad. De 'cycle based timing' in 'DramInit0' is afgesteld om het aanwezige geheugen goed te ondersteunen.</font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">5) De 'backplate' voor de V5-6000 &amp; V5-5500 is hetzelfde op het ronde gaatje ná. Het ronde gaatje is voor de Voodoo Volts connector. De 'backplate' van de V4-4500 is bijna goed, echter zit het bovenste steunpootje welke de 'backplate' met het PCB verbind op de verkeerde plek.</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_22.jpg" width="590" height="164"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">6) Nu we toch over 'backplates' bezig zijn- Een aantal latere V5-6000 zijn gepost met oude/vroege 'backplates'. blijkbaar had 3dfx nog geen tijd om nieuwe 'backplates' te maken en hebben ze de oude eerst gebruikt.</font></p>
+
+<p align="center"><a href="trivia/trivia_v6k_17.jpg" target="_blank"><font size="2" face="Comic Sans MS"><img border="0" src="trivia/trivia_v6k_18.jpg" alt="Klik voor de uitvergroting in een nieuw scherm" width="400" height="266"></font></a></p>
+
+<p align="left"><font face="Comic Sans MS" size="2">Quantum3D heeft de rechten voor SLI met de VSA-100 chips gekregen nét voordat 3dfx de deuren sloot. Ondanks dat hebben ze officieel nooit een V5-6000 systeem verkocht. Alleen de AA5 systemen met 8-way AAlchemy kaarten. Toch heeft Quantum3D enkele V5-6000's gebruikt om anti-aliasing te laten zien aan klanten. (Zoals de foto hierboven laat zien. (klik voor de uitvergroting)</font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2"><img border="0" src="trivia/trivia_v6k_16.jpg" width="295" height="206"></font></p>
+
+<p align="center"><font face="Comic Sans MS" size="2">Foto van de V5-6000 doos welke van de 3dfx website uit 2000 komt. </font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v5_fans.jpg" width="500" height="345"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Een interessant onderdeel voor de 'Intel' revisie van de V5-6000 is deze prototype koeler. De koeler komt van een voormalig engineer welke verteld dat er maar een paar van gemaakt zijn en dat deze nog nooit waren geïnstalleerd op een videokaart. Eigenlijk is dat ook niet zo vreemd omdat het een extreem grote koeler is welke alleen op de 'Intel' revisies past. 3dfx heeft de 'Intel' revisies maar kort gehad, zodoende had het geen zin om de koeler te installeren.</font></p>
+
+<p align="center"><font size="2" face="Comic Sans MS"><img border="0" src="prototypes/proto_v6k_3700_hs.jpg" width="600" height="391"></font></p>
+
+<p align="left"><font size="2" face="Comic Sans MS">Ik kon de verleiding niet weerstaan om dit mooie stukje techniek toch te gaan installeren. Ik heb de koeler laten modificeren zodat 'ie op een V5-6000 3700-A met PCI Rework past. De koeler werkt er prima op.
+Vier van de 'feature connector pins' zijn verwijderd. Er is ook een stukje verwijderd omdat de BIOS chip in de weg zat.</font></p>
+
+<hr size="6">
+<p align="center"><font face="Comic Sans MS" size="2">De volgende personen worden hartelijk bedankt voor informatie, suggesties, het valideren van de FAQ en andere contributies: In willekeurige volgorde : Hank Semenec, V-Man, Logical Madness, Oscar, Omega_Supreme, Jiri Soucek,
+Chosen_One, O.B. Kenobi, Thandor en diegene die geholpen hebben via posts op verchillende 3dfx fora.</font></p>
+
+<hr size="6">
+<p align="center"><a href="../3dfx.1.html" target="_top"><font face="Comic Sans MS" size="2"><img border="0" src="logos/black_v6k_logo.jpg" alt="Klik op de V5-6000 om naar de hoofdpagina te gaan." width="125" height="44"></font></a></p>
+
+</body>
+
+</html>
